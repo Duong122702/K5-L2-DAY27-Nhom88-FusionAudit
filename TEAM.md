@@ -2,10 +2,10 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm (mã nhóm):
-- Lớp / Level:
-- Nhánh thực hiện: A / B / C
-- Repo nhóm: `K5-<Level>-DAY27-<TenNhom>-FusionAudit`
+- Tên nhóm (mã nhóm): Nhom88
+- Lớp / Level: K5 · L2
+- Nhánh thực hiện: A
+- Repo nhóm: `K5-L2-DAY27-Nhom88-FusionAudit`
 
 ## Thành viên
 
@@ -13,20 +13,19 @@
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) |
-|   2 | ...    | ...  | ...   | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) |
-|   3 | ...    | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt; kiêm Điều phối nếu nhóm 4) |
-|   4 | ...    | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) |
-
-*(Nếu nhóm 5 người, thêm dòng `5` với bí danh `P5`, vai trò `Điều phối (giữ giờ, 5 slide)`.)*
+|   1 | Thanh ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) · chủ seq 05 |
+|   2 | Nguyễn Việt Minh | 2A202604043 | ... | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) · chủ seq 04, 5 slide |
+|   3 | Trần Anh ... | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) · chủ seq 02 |
+|   4 | Huy ...      | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) · chủ seq 03 |
+|   5 | Cao Văn Dương | 2A202604056 | duong.cv.hec@gmail.com | P5      | Điều phối (giữ giờ, gắn tag, `group_report.md`) · chủ seq 01 |
 
 Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
 
 ## Ghi nhận T1 · Ba nhân chứng (frame 0, sequence 01)
 
-- Xe đỗ track: ...
-- Xe chạy track: ...
-- Nhân chứng đang bất đồng (nếu có): ...
+- Xe đỗ track: track 1 (Car, x ≈ 9,9 m, y ≈ −5,9 m; tốc độ 0,0 m/s): điểm LiDAR, ảnh camera và cuboid khớp, không thấy lệch.
+- Xe chạy track: track 7 (Car, x ≈ 25,5 m, y ≈ −1,8 m; tốc độ ≈ 13,1 m/s): điểm LiDAR, ảnh camera và cuboid khớp, không thấy lệch.
+- Nhân chứng đang bất đồng (nếu có): không có ở frame 0. Xe đỗ và xe chạy đều khớp, nên tại frame 0 chưa có dấu hiệu lỗi calibration hay lệch đồng bộ.
 
 ## Cá nhân
 
