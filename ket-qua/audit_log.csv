@@ -1,0 +1,9 @@
+seq,frame,track_id,cam,reviewer,reason,finding
+sequence_03,2,10,cam05,P4,moving_only: moving-static 9.7 px,"T10 (chạy) hộp lệch rõ khỏi thân xe, khoảng 80 px; T5 và T1 (đỗ) cùng ảnh ôm khít; cờ đúng"
+sequence_03,5,2,cam01,P4,yaw_flip: frame tham chiếu,"mũi hộp ở đầu gần bên trái"
+sequence_03,6,2,cam01,P4,yaw_flip: frame 6-9,"mũi hộp quay sang đầu xa, xe đứng yên; cờ đúng"
+sequence_03,11,4,cam03,P4,implied_speed: 84 m/s,"T4 ôm xe xanh lá"
+sequence_03,12,6,cam03,P4,implied_speed: 84 m/s,"xe xanh lá giờ mang T6, T4 sang xe phía sau: đổi ID; cờ đúng"
+sequence_03,12,8,cam05,P4,moving_only: kiểm ngoài khoảng cờ,"T8 vẫn lệch khỏi thân xe (74 px): lỗi kéo dài quá frame 9"
+sequence_04,8,5,cam01,P2,size_plausible l=9.50 m (9 xe khác 4.25-4.79 m); điểm LiDAR trong box chỉ trải 4.77 m,Xe con ~4.8 m; hộp thừa ~2.4 m mỗi đầu ra mặt đường; cờ ĐÚNG; LBL - vẽ lại l ~4.8 m
+sequence_04,7,90,cam01,P2,no_support f4-11 (0 điểm LiDAR 8/8 frame; nới box 1 m vẫn 0; không khớp detection 2D),Dưới hộp là đường trống không có xe; cờ ĐÚNG; box ma LBL/MDL - xóa track 90 f4-11
