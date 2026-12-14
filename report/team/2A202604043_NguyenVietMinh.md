@@ -4,7 +4,7 @@
 
 - Họ tên: Nguyễn Việt Minh
 - MSSV: 2A202604043
-- Email: ...
+- Email: ghi trong `TEAM.md` (dòng P2)
 - Bí danh & vai trò trong nhóm: P2 · Người chạy lệnh — chủ sequence 04 (≤ 6 lượt mở ảnh) và làm 5 slide `ket-qua/present.pdf`
 
 ## 2. Phần việc phụ trách và đóng góp cụ thể
