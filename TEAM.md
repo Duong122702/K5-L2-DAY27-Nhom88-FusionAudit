@@ -13,10 +13,10 @@
 
 | STT | Họ tên | MSSV | Email | Bí danh | Vai trò |
 | --: | ------ | ---- | ----- | ------- | ------- |
-|   1 | Thanh ...    | ...  | ...   | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) · chủ seq 05 |
-|   2 | Nguyễn Việt Minh | 2A202604043 | ... | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) · chủ seq 04, 5 slide |
-|   3 | Trần Anh ... | ...  | ...   | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) · chủ seq 02 |
-|   4 | Huy ...      | ...  | ...   | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) · chủ seq 03 |
+|   1 | Lê Đức Thanh | 2A202603328 | leducthanh26012003@gmail.com | P1      | Trưởng guideline (chốt ngưỡng `thresholds.yaml`, ghi lý do từ phân bố) · chủ seq 05 |
+|   2 | Nguyễn Việt Minh | 2A202604043 | nvm23012003@gmail.com | P2      | Người chạy lệnh (`labkit`, `fusion_checks_l2.py`, giữ tên tệp) · chủ seq 04, 5 slide |
+|   3 | Phạm Trần Anh | 2A202604057 | trananhpham512@gmail.com | P3      | Trưởng nhật ký (`audit_log.csv`, giữ quỹ 30 lượt) · chủ seq 02 |
+|   4 | Phạm Quang Huy | 2A202604055 | huyde1357@gmail.com | P4      | Trưởng QC (`qc6.csv`, kiểm mỗi nhận định có một con số) · chủ seq 03 |
 |   5 | Cao Văn Dương | 2A202604056 | duong.cv.hec@gmail.com | P5      | Điều phối (giữ giờ, gắn tag, `group_report.md`) · chủ seq 01 |
 
 Chia sequence 01–04 cho các máy: một sequence chỉ nằm trên một máy CVAT; ai mở ảnh của sequence nào thì sang máy đó. Trưởng nhật ký là người duy nhất ghi `audit_log.csv` để quỹ 30 lượt không bị đếm trùng.
