@@ -7,8 +7,8 @@ Quỹ: 4/6 lượt (track 4: 1, track 9: 1, track 3: 1, track 8: 1).
 ## A. Dòng audit_log (→ Trần Anh dán vào ket-qua/audit_log.csv)
 
 ```csv
-sequence_05,14,4,cam01,P1,calib_step: 0.75 deg từ frame 12,"T4 (đỗ 0,6 m/s) hộp lệch khỏi thân xe về phía dưới-phải; script đo 15 px (frame 11: 3 px): nhảy bậc từ frame 12; cờ đúng"
-sequence_05,14,9,cam01,P1,calib_step: so xe chạy với xe đỗ,"T9 (chạy 11,2 m/s) cũng lệch, cỡ bằng T4 (script 14 px so với 15 px): lệch không phụ thuộc tốc độ → calibration, không phải đồng bộ; cờ đúng"
+sequence_05,14,4,cam01,P1,calib_step: 0.75 deg từ frame 12,"T4 (đỗ 0,6 m/s) hộp dời sang trái so với thân xe, không lệch dọc; script đo 15 px ngang, 2 px dọc (frame 11: 3 px): nhảy bậc từ frame 12; cờ đúng"
+sequence_05,14,9,cam01,P1,calib_step: so xe chạy với xe đỗ,"T9 (chạy 11,2 m/s) cũng dời sang trái, cỡ bằng T4 (script 14 px so với 15 px): lệch không phụ thuộc tốc độ → calibration, không phải đồng bộ; cờ đúng"
 sequence_05,14,3,cam03,P1,implied_speed: 95 m/s,"T3 ôm xe màu vàng bên phải ảnh cam03"
 sequence_05,15,8,cam03,P1,implied_speed: 91 m/s,"T3 nhảy sang xe khác, T8 nhảy sang xe vàng của T3: đổi ID T3/T8 từ frame 15; cờ đúng"
 ```
