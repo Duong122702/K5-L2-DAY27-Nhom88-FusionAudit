@@ -1,4 +1,10 @@
 seq,frame,track_id,cam,reviewer,reason,finding
+sequence_01,7,2,cam03,P5,calib_step: frame tham chiếu trước bậc (cờ f8-19),"T2 (đỗ) hộp ôm khít thân xe, lệch < 5 px"
+sequence_01,8,2,cam03,P5,calib_step: 1.10 deg từ frame 8,"T2 (đỗ) hộp lệch khỏi thân xe ~10-15 px, frame 7 còn khít: nhảy bậc; cờ đúng"
+sequence_01,8,10,cam03,P5,calib_step: so xe chạy với xe đỗ,"T10 (chạy 13,4 m/s) lệch cỡ bằng T2 (đỗ) ~10-15 px: lệch không phụ thuộc tốc độ → calibration, không phải đồng bộ; cờ đúng"
+sequence_01,8,7,cam01,P5,calib_step: kiểm camera không có cờ,"Không thấy được xe/hộp T7 trên cam01 frame 8 (xe ở ~36 m): không xác nhận được cam01"
+sequence_01,9,3,cam01,P5,size_drift: frame tham chiếu l=4.35 m,"T3 (đỗ) hộp ôm vừa xe"
+sequence_01,10,3,cam01,P5,size_drift: l 4.35 → 5.44 m (+25%),"Hộp T3 dài thừa ~1 m khỏi xe, xe đứng yên, w/h không đổi; cờ đúng, LBL"
 sequence_03,2,10,cam05,P4,moving_only: moving-static 9.7 px,"T10 (chạy) hộp lệch rõ khỏi thân xe, khoảng 80 px; T5 và T1 (đỗ) cùng ảnh ôm khít; cờ đúng"
 sequence_03,5,2,cam01,P4,yaw_flip: frame tham chiếu,"mũi hộp ở đầu gần bên trái"
 sequence_03,6,2,cam01,P4,yaw_flip: frame 6-9,"mũi hộp quay sang đầu xa, xe đứng yên; cờ đúng"

@@ -1,4 +1,10 @@
 seq,cam,calib_step_frame,sync_signature,flags_confirmed,flags_false,main_root_cause,verdict,condition
+sequence_01,cam01,,khong,1,0,LBL,Rework,"Vẽ lại T3 frame 10-19 về l ≈ 4,35 m như frame 0-9, chạy lại size_drift không còn cờ"
+sequence_01,cam03,8,khong,1,0,SNS,Rework,"Hiệu chỉnh lại extrinsic cam03 từ frame 8 (đang lệch 0,9-1,1° ≈ 10-19 px > 0,5°), chạy lại calib_step không còn cờ và T2 frame 8 ôm khít"
+sequence_01,cam05,,khong,0,0,LBL,Rework,"T3 thấy trên cam05 (u ≈ 742): vẽ lại T3 frame 10-19 về l ≈ 4,35 m, chạy lại size_drift không còn cờ"
+sequence_02,cam01,,khong,0,0,,Release,"0 cờ ở 6 luật; calib_log không đổi frame 0-19; residual xe đỗ trung vị 1,7 px, xe chạy 2,3 px (chênh 0,6 px < moving_px 6)"
+sequence_02,cam03,,khong,0,0,,Release,"0 cờ ở 6 luật; calib_log không đổi frame 0-19; residual xe đỗ trung vị 1,6 px, xe chạy 3,1 px (chênh 1,5 px < moving_px 6)"
+sequence_02,cam05,,khong,0,0,,Release,"0 cờ ở 6 luật; calib_log không đổi frame 0-19; residual xe đỗ trung vị 2,1 px, xe chạy 2,5 px (chênh 0,4 px < moving_px 6)"
 sequence_03,cam01,,khong,1,0,LBL,Rework,"Sửa yaw T2 frame 6-9, đổi lại ID T4/T6 frame 12-19, rồi chạy lại size_drift và implied_speed không còn cờ"
 sequence_03,cam03,,khong,2,0,LBL,Rework,"Đổi lại ID T4/T6 frame 12-19 và sửa yaw T2 frame 6-9, rồi chạy lại implied_speed không còn cờ"
 sequence_03,cam05,,co,1,0,SNS,Rework,"Đồng bộ lại timestamp cam05, chạy lại moving_only trên frame 0-19 không còn cờ và T8 frame 12 ôm khít xe"
