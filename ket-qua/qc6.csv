@@ -9,8 +9,8 @@ sequence_03,cam01,,khong,1,0,LBL,Rework,"Sửa yaw T2 frame 6-9, đổi lại ID
 sequence_03,cam03,,khong,2,0,LBL,Rework,"Đổi lại ID T4/T6 frame 12-19 và sửa yaw T2 frame 6-9, rồi chạy lại implied_speed không còn cờ"
 sequence_03,cam05,,co,1,0,SNS,Rework,"Đồng bộ lại timestamp cam05, chạy lại moving_only trên frame 0-19 không còn cờ và T8 frame 12 ôm khít xe"
 sequence_04,cam01,,khong,2,0,LBL,Rework,vẽ lại T5 f0-19 l ~4.8 m và xóa T90 f4-11; chạy lại size_plausible + no_support phải 0 cờ
-sequence_04,cam03,,khong,1,0,LBL,Rework,T5 lọt mép cam03 (x 1818-1920); vẽ lại T5 f0-19 l ~4.8 m rồi chạy lại size_plausible
-sequence_04,cam05,,khong,2,0,LBL,Rework,vẽ lại T5 f0-19 l ~4.8 m và xóa T90 f4-11; chạy lại size_plausible + no_support phải 0 cờ
-sequence_05,cam01,12,khong,3,0,SNS,Rework,"Hiệu chỉnh lại extrinsic cam01 từ frame 12 (đang lệch 0,75° ≈ 13 px > 0,5°) và đổi lại ID T3/T8 frame 15-19, chạy lại calib_step và implied_speed không còn cờ"
+sequence_04,cam03,,khong,0,0,LBL,Rework,T5 lọt mép cam03 (x 1818-1920); vẽ lại T5 f0-19 l ~4.8 m rồi chạy lại size_plausible
+sequence_04,cam05,,khong,0,0,LBL,Rework,vẽ lại T5 f0-19 l ~4.8 m và xóa T90 f4-11; chạy lại size_plausible + no_support phải 0 cờ
+sequence_05,cam01,12,khong,1,0,SNS,Rework,"Hiệu chỉnh lại extrinsic cam01 từ frame 12 (đang lệch 0,75° ≈ 13 px > 0,5°) và đổi lại ID T3/T8 frame 15-19, chạy lại calib_step và implied_speed không còn cờ"
 sequence_05,cam03,,khong,2,0,LBL,Rework,"Đổi lại ID T3/T8 frame 15-19, chạy lại implied_speed không còn cờ"
-sequence_05,cam05,,khong,2,0,LBL,Rework,"Đổi lại ID T3/T8 frame 15-19, chạy lại implied_speed không còn cờ"
+sequence_05,cam05,,khong,0,0,LBL,Rework,"Đổi lại ID T3/T8 frame 15-19, chạy lại implied_speed không còn cờ"
